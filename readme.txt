@@ -2,7 +2,7 @@
 Contributors:      handyplugins, m_uysl
 Tags:              ai, gpt, openai, copilot, chatgpt
 Requires at least: 5.4
-Tested up to:      7.1
+Tested up to:      7.2
 Requires PHP:      7.2.5
 Stable tag:        1.4.5
 License:           GPLv2 or later
